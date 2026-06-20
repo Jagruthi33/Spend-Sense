@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "235023340130",
+    "project_id": "spendsense-29afc",
+    "storage_bucket": "spendsense-29afc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235023340130:android:17ef4c595db931eb61b73b",
+        "android_client_info": {
+          "package_name": "com.example.spendsense"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVX3_Tf373yBe-dujmGHFgGBF9bDol7ZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
